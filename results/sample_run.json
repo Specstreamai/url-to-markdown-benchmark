@@ -1,0 +1,801 @@
+{
+ "recorded_at": "2026-12-03T01:32:24Z",
+ "urls": [
+  "https://docs.python.org/3/tutorial/classes.html",
+  "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+  "https://react.dev/learn",
+  "https://docs.github.com/en/get-started/start-your-journey/about-github-and-git",
+  "https://en.wikipedia.org/wiki/Web_scraping",
+  "https://www.bbc.com/news/technology",
+  "https://www.theguardian.com/technology",
+  "https://news.ycombinator.com/",
+  "https://blog.cloudflare.com/",
+  "https://simonwillison.net/",
+  "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+  "https://www.ikea.com/us/en/p/billy-bookcase-white-00263850/",
+  "https://www.apple.com/iphone/",
+  "https://github.com/python/cpython",
+  "https://github.com/microsoft/vscode/blob/main/README.md",
+  "https://pypi.org/project/requests/",
+  "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+  "https://www.gov.uk/browse/tax",
+  "https://arxiv.org/pdf/1706.03762",
+  "https://www.irs.gov/pub/irs-pdf/fw9.pdf"
+ ],
+ "summary": [
+  {
+   "provider": "specstream",
+   "pages_ok": 20,
+   "pages": 20,
+   "median_ms": 1677,
+   "p90_ms": 6458,
+   "median_words": 1291,
+   "median_tokens": 2086,
+   "words_per_token": 0.633,
+   "token_reduction_vs_html": 0.971,
+   "boilerplate_line_share": 0.0,
+   "usd_per_1k_pages": 0.8
+  },
+  {
+   "provider": "firecrawl",
+   "pages_ok": 20,
+   "pages": 20,
+   "median_ms": 1504,
+   "p90_ms": 6238,
+   "median_words": 1291,
+   "median_tokens": 2086,
+   "words_per_token": 0.635,
+   "token_reduction_vs_html": 0.971,
+   "boilerplate_line_share": 0.0,
+   "usd_per_1k_pages": 0.8
+  },
+  {
+   "provider": "local_text",
+   "pages_ok": 17,
+   "pages": 20,
+   "median_ms": 168,
+   "p90_ms": 468,
+   "median_words": 1671,
+   "median_tokens": 2621,
+   "words_per_token": 0.634,
+   "token_reduction_vs_html": 0.944,
+   "boilerplate_line_share": 0.014,
+   "usd_per_1k_pages": 0.0
+  },
+  {
+   "provider": "raw_html",
+   "pages_ok": 17,
+   "pages": 20,
+   "median_ms": 117,
+   "p90_ms": 401,
+   "median_words": 37980,
+   "median_tokens": 53389,
+   "words_per_token": 0.62,
+   "token_reduction_vs_html": 0.0,
+   "boilerplate_line_share": 0.005,
+   "usd_per_1k_pages": 0.0
+  }
+ ],
+ "rows": [
+  {
+   "provider": "specstream",
+   "url": "https://docs.python.org/3/tutorial/classes.html",
+   "ok": true,
+   "error": null,
+   "ms": 1818,
+   "words": 5433,
+   "tokens": 8372
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://docs.python.org/3/tutorial/classes.html",
+   "ok": true,
+   "error": null,
+   "ms": 1562,
+   "words": 5433,
+   "tokens": 8372
+  },
+  {
+   "provider": "local_text",
+   "url": "https://docs.python.org/3/tutorial/classes.html",
+   "ok": true,
+   "error": null,
+   "ms": 172,
+   "words": 5859,
+   "tokens": 8870
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://docs.python.org/3/tutorial/classes.html",
+   "ok": true,
+   "error": null,
+   "ms": 142,
+   "words": 16933,
+   "tokens": 27053
+  },
+  {
+   "provider": "specstream",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+   "ok": true,
+   "error": null,
+   "ms": 981,
+   "words": 379,
+   "tokens": 554
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+   "ok": true,
+   "error": null,
+   "ms": 1308,
+   "words": 379,
+   "tokens": 554
+  },
+  {
+   "provider": "local_text",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+   "ok": true,
+   "error": null,
+   "ms": 86,
+   "words": 1829,
+   "tokens": 2965
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+   "ok": true,
+   "error": null,
+   "ms": 14,
+   "words": 29040,
+   "tokens": 52914
+  },
+  {
+   "provider": "specstream",
+   "url": "https://react.dev/learn",
+   "ok": true,
+   "error": null,
+   "ms": 505,
+   "words": 2272,
+   "tokens": 3972
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://react.dev/learn",
+   "ok": true,
+   "error": null,
+   "ms": 372,
+   "words": 2272,
+   "tokens": 3972
+  },
+  {
+   "provider": "local_text",
+   "url": "https://react.dev/learn",
+   "ok": true,
+   "error": null,
+   "ms": 84,
+   "words": 2152,
+   "tokens": 3455
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://react.dev/learn",
+   "ok": true,
+   "error": null,
+   "ms": 34,
+   "words": 42537,
+   "tokens": 61362
+  },
+  {
+   "provider": "specstream",
+   "url": "https://docs.github.com/en/get-started/start-your-journey/about-github-and-git",
+   "ok": true,
+   "error": null,
+   "ms": 614,
+   "words": 670,
+   "tokens": 1156
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://docs.github.com/en/get-started/start-your-journey/about-github-and-git",
+   "ok": true,
+   "error": null,
+   "ms": 13017,
+   "words": 564,
+   "tokens": 847
+  },
+  {
+   "provider": "local_text",
+   "url": "https://docs.github.com/en/get-started/start-your-journey/about-github-and-git",
+   "ok": true,
+   "error": null,
+   "ms": 408,
+   "words": 1109,
+   "tokens": 1798
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://docs.github.com/en/get-started/start-your-journey/about-github-and-git",
+   "ok": true,
+   "error": null,
+   "ms": 280,
+   "words": 26998,
+   "tokens": 46455
+  },
+  {
+   "provider": "specstream",
+   "url": "https://en.wikipedia.org/wiki/Web_scraping",
+   "ok": true,
+   "error": null,
+   "ms": 1453,
+   "words": 4397,
+   "tokens": 6964
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://en.wikipedia.org/wiki/Web_scraping",
+   "ok": true,
+   "error": null,
+   "ms": 1352,
+   "words": 4397,
+   "tokens": 6964
+  },
+  {
+   "provider": "local_text",
+   "url": "https://en.wikipedia.org/wiki/Web_scraping",
+   "ok": true,
+   "error": null,
+   "ms": 168,
+   "words": 4896,
+   "tokens": 7723
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://en.wikipedia.org/wiki/Web_scraping",
+   "ok": true,
+   "error": null,
+   "ms": 117,
+   "words": 38439,
+   "tokens": 61966
+  },
+  {
+   "provider": "specstream",
+   "url": "https://www.bbc.com/news/technology",
+   "ok": true,
+   "error": null,
+   "ms": 502,
+   "words": 715,
+   "tokens": 1013
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://www.bbc.com/news/technology",
+   "ok": true,
+   "error": null,
+   "ms": 685,
+   "words": 715,
+   "tokens": 1013
+  },
+  {
+   "provider": "local_text",
+   "url": "https://www.bbc.com/news/technology",
+   "ok": true,
+   "error": null,
+   "ms": 114,
+   "words": 1785,
+   "tokens": 2621
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://www.bbc.com/news/technology",
+   "ok": true,
+   "error": null,
+   "ms": 59,
+   "words": 75025,
+   "tokens": 130938
+  },
+  {
+   "provider": "specstream",
+   "url": "https://www.theguardian.com/technology",
+   "ok": true,
+   "error": null,
+   "ms": 3831,
+   "words": 1922,
+   "tokens": 3116
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://www.theguardian.com/technology",
+   "ok": true,
+   "error": null,
+   "ms": 3756,
+   "words": 1922,
+   "tokens": 3116
+  },
+  {
+   "provider": "local_text",
+   "url": "https://www.theguardian.com/technology",
+   "ok": true,
+   "error": null,
+   "ms": 245,
+   "words": 1226,
+   "tokens": 1938
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://www.theguardian.com/technology",
+   "ok": true,
+   "error": null,
+   "ms": 197,
+   "words": 111580,
+   "tokens": 189189
+  },
+  {
+   "provider": "specstream",
+   "url": "https://news.ycombinator.com/",
+   "ok": true,
+   "error": null,
+   "ms": 6458,
+   "words": 590,
+   "tokens": 940
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://news.ycombinator.com/",
+   "ok": true,
+   "error": null,
+   "ms": 6238,
+   "words": 590,
+   "tokens": 940
+  },
+  {
+   "provider": "local_text",
+   "url": "https://news.ycombinator.com/",
+   "ok": true,
+   "error": null,
+   "ms": 952,
+   "words": 621,
+   "tokens": 917
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://news.ycombinator.com/",
+   "ok": true,
+   "error": null,
+   "ms": 888,
+   "words": 5318,
+   "tokens": 8005
+  },
+  {
+   "provider": "specstream",
+   "url": "https://blog.cloudflare.com/",
+   "ok": true,
+   "error": null,
+   "ms": 374,
+   "words": 3777,
+   "tokens": 6316
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://blog.cloudflare.com/",
+   "ok": true,
+   "error": null,
+   "ms": 942,
+   "words": 3777,
+   "tokens": 6316
+  },
+  {
+   "provider": "local_text",
+   "url": "https://blog.cloudflare.com/",
+   "ok": true,
+   "error": null,
+   "ms": 85,
+   "words": 1264,
+   "tokens": 2106
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://blog.cloudflare.com/",
+   "ok": true,
+   "error": null,
+   "ms": 34,
+   "words": 37980,
+   "tokens": 53389
+  },
+  {
+   "provider": "specstream",
+   "url": "https://simonwillison.net/",
+   "ok": true,
+   "error": null,
+   "ms": 1994,
+   "words": 4077,
+   "tokens": 6011
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://simonwillison.net/",
+   "ok": true,
+   "error": null,
+   "ms": 1447,
+   "words": 4077,
+   "tokens": 6011
+  },
+  {
+   "provider": "local_text",
+   "url": "https://simonwillison.net/",
+   "ok": true,
+   "error": null,
+   "ms": 56,
+   "words": 5026,
+   "tokens": 7288
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://simonwillison.net/",
+   "ok": true,
+   "error": null,
+   "ms": 42,
+   "words": 16185,
+   "tokens": 25106
+  },
+  {
+   "provider": "specstream",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "ok": true,
+   "error": null,
+   "ms": 2565,
+   "words": 217,
+   "tokens": 341
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "ok": true,
+   "error": null,
+   "ms": 3064,
+   "words": 217,
+   "tokens": 341
+  },
+  {
+   "provider": "local_text",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "ok": true,
+   "error": null,
+   "ms": 371,
+   "words": 248,
+   "tokens": 368
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "ok": true,
+   "error": null,
+   "ms": 419,
+   "words": 1080,
+   "tokens": 2319
+  },
+  {
+   "provider": "specstream",
+   "url": "https://www.ikea.com/us/en/p/billy-bookcase-white-00263850/",
+   "ok": true,
+   "error": null,
+   "ms": 4659,
+   "words": 1156,
+   "tokens": 1672
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://www.ikea.com/us/en/p/billy-bookcase-white-00263850/",
+   "ok": true,
+   "error": null,
+   "ms": 2794,
+   "words": 1156,
+   "tokens": 1672
+  },
+  {
+   "provider": "local_text",
+   "url": "https://www.ikea.com/us/en/p/billy-bookcase-white-00263850/",
+   "ok": true,
+   "error": null,
+   "ms": 468,
+   "words": 2804,
+   "tokens": 3946
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://www.ikea.com/us/en/p/billy-bookcase-white-00263850/",
+   "ok": true,
+   "error": null,
+   "ms": 362,
+   "words": 173221,
+   "tokens": 286910
+  },
+  {
+   "provider": "specstream",
+   "url": "https://www.apple.com/iphone/",
+   "ok": true,
+   "error": null,
+   "ms": 987,
+   "words": 866,
+   "tokens": 1366
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://www.apple.com/iphone/",
+   "ok": true,
+   "error": null,
+   "ms": 1131,
+   "words": 866,
+   "tokens": 1366
+  },
+  {
+   "provider": "local_text",
+   "url": "https://www.apple.com/iphone/",
+   "ok": true,
+   "error": null,
+   "ms": 139,
+   "words": 15541,
+   "tokens": 22693
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://www.apple.com/iphone/",
+   "ok": true,
+   "error": null,
+   "ms": 35,
+   "words": 65203,
+   "tokens": 104883
+  },
+  {
+   "provider": "specstream",
+   "url": "https://github.com/python/cpython",
+   "ok": true,
+   "error": null,
+   "ms": 1988,
+   "words": 1426,
+   "tokens": 2490
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://github.com/python/cpython",
+   "ok": true,
+   "error": null,
+   "ms": 1725,
+   "words": 1426,
+   "tokens": 2490
+  },
+  {
+   "provider": "local_text",
+   "url": "https://github.com/python/cpython",
+   "ok": true,
+   "error": null,
+   "ms": 475,
+   "words": 1671,
+   "tokens": 2772
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://github.com/python/cpython",
+   "ok": true,
+   "error": null,
+   "ms": 401,
+   "words": 63078,
+   "tokens": 86543
+  },
+  {
+   "provider": "specstream",
+   "url": "https://github.com/microsoft/vscode/blob/main/README.md",
+   "ok": true,
+   "error": null,
+   "ms": 782,
+   "words": 982,
+   "tokens": 1682
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://github.com/microsoft/vscode/blob/main/README.md",
+   "ok": true,
+   "error": null,
+   "ms": 576,
+   "words": 982,
+   "tokens": 1682
+  },
+  {
+   "provider": "local_text",
+   "url": "https://github.com/microsoft/vscode/blob/main/README.md",
+   "ok": true,
+   "error": null,
+   "ms": 361,
+   "words": 964,
+   "tokens": 1602
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://github.com/microsoft/vscode/blob/main/README.md",
+   "ok": true,
+   "error": null,
+   "ms": 31,
+   "words": 41377,
+   "tokens": 61829
+  },
+  {
+   "provider": "specstream",
+   "url": "https://pypi.org/project/requests/",
+   "ok": true,
+   "error": null,
+   "ms": 1536,
+   "words": 446,
+   "tokens": 805
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://pypi.org/project/requests/",
+   "ok": true,
+   "error": null,
+   "ms": 600,
+   "words": 446,
+   "tokens": 805
+  },
+  {
+   "provider": "local_text",
+   "url": "https://pypi.org/project/requests/",
+   "ok": true,
+   "error": null,
+   "ms": 112,
+   "words": 35,
+   "tokens": 53
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://pypi.org/project/requests/",
+   "ok": true,
+   "error": null,
+   "ms": 141,
+   "words": 307,
+   "tokens": 759
+  },
+  {
+   "provider": "specstream",
+   "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+   "ok": true,
+   "error": null,
+   "ms": 5266,
+   "words": 10235,
+   "tokens": 15335
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+   "ok": true,
+   "error": null,
+   "ms": 3943,
+   "words": 10235,
+   "tokens": 15335
+  },
+  {
+   "provider": "local_text",
+   "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 32,
+   "words": 0,
+   "tokens": 0
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 27,
+   "words": 0,
+   "tokens": 0
+  },
+  {
+   "provider": "specstream",
+   "url": "https://www.gov.uk/browse/tax",
+   "ok": true,
+   "error": null,
+   "ms": 626,
+   "words": 122,
+   "tokens": 227
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://www.gov.uk/browse/tax",
+   "ok": true,
+   "error": null,
+   "ms": 397,
+   "words": 122,
+   "tokens": 227
+  },
+  {
+   "provider": "local_text",
+   "url": "https://www.gov.uk/browse/tax",
+   "ok": true,
+   "error": null,
+   "ms": 130,
+   "words": 548,
+   "tokens": 905
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://www.gov.uk/browse/tax",
+   "ok": true,
+   "error": null,
+   "ms": 113,
+   "words": 9606,
+   "tokens": 15727
+  },
+  {
+   "provider": "specstream",
+   "url": "https://arxiv.org/pdf/1706.03762",
+   "ok": true,
+   "error": null,
+   "ms": 11160,
+   "words": 6458,
+   "tokens": 10109
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://arxiv.org/pdf/1706.03762",
+   "ok": true,
+   "error": null,
+   "ms": 9406,
+   "words": 6458,
+   "tokens": 10109
+  },
+  {
+   "provider": "local_text",
+   "url": "https://arxiv.org/pdf/1706.03762",
+   "ok": false,
+   "error": "not HTML (application/pdf)",
+   "ms": 39,
+   "words": 0,
+   "tokens": 0
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://arxiv.org/pdf/1706.03762",
+   "ok": false,
+   "error": "not HTML (application/pdf)",
+   "ms": 52,
+   "words": 0,
+   "tokens": 0
+  },
+  {
+   "provider": "specstream",
+   "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "ok": true,
+   "error": null,
+   "ms": 7536,
+   "words": 6498,
+   "tokens": 9702
+  },
+  {
+   "provider": "firecrawl",
+   "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "ok": true,
+   "error": null,
+   "ms": 4914,
+   "words": 6498,
+   "tokens": 9702
+  },
+  {
+   "provider": "local_text",
+   "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "ok": false,
+   "error": "not HTML (application/pdf)",
+   "ms": 857,
+   "words": 0,
+   "tokens": 0
+  },
+  {
+   "provider": "raw_html",
+   "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "ok": false,
+   "error": "not HTML (application/pdf)",
+   "ms": 808,
+   "words": 0,
+   "tokens": 0
+  }
+ ]
+}

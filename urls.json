@@ -1,0 +1,22 @@
+[
+  {"kind": "docs", "url": "https://docs.python.org/3/tutorial/classes.html"},
+  {"kind": "docs", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404"},
+  {"kind": "docs", "url": "https://react.dev/learn"},
+  {"kind": "docs", "url": "https://docs.github.com/en/get-started/start-your-journey/about-github-and-git"},
+  {"kind": "news", "url": "https://en.wikipedia.org/wiki/Web_scraping"},
+  {"kind": "news", "url": "https://www.bbc.com/news/technology"},
+  {"kind": "news", "url": "https://www.theguardian.com/technology"},
+  {"kind": "news", "url": "https://news.ycombinator.com/"},
+  {"kind": "blog", "url": "https://blog.cloudflare.com/"},
+  {"kind": "blog", "url": "https://simonwillison.net/"},
+  {"kind": "ecommerce", "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"},
+  {"kind": "ecommerce", "url": "https://www.ikea.com/us/en/p/billy-bookcase-white-00263850/"},
+  {"kind": "ecommerce", "url": "https://www.apple.com/iphone/"},
+  {"kind": "github", "url": "https://github.com/python/cpython"},
+  {"kind": "github", "url": "https://github.com/microsoft/vscode/blob/main/README.md"},
+  {"kind": "package", "url": "https://pypi.org/project/requests/"},
+  {"kind": "qa", "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array"},
+  {"kind": "gov", "url": "https://www.gov.uk/browse/tax"},
+  {"kind": "pdf", "url": "https://arxiv.org/pdf/1706.03762"},
+  {"kind": "pdf", "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf"}
+]
